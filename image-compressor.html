@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Compressor &amp; Resizer – Free, Private, In-Browser | ToolNest</title>
+<meta name="description" content="Compress and resize JPG, PNG and WebP images online for free. Adjust quality and width, preview the result, and download — files never leave your device.">
+<meta name="robots" content="index, follow">
+<!-- Canonical is a relative placeholder: replace with your absolute domain URL when you publish (see README.md). -->
+<link rel="canonical" href="./image-compressor.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Image Compressor &amp; Resizer – Free, Private, In-Browser | ToolNest">
+<meta property="og:description" content="Compress and resize JPG, PNG and WebP images online for free. Adjust quality and width, preview the result, and download — files never leave your device.">
+<meta property="og:url" content="./image-compressor.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Compressor &amp; Resizer – Free, Private, In-Browser | ToolNest">
+<meta name="twitter:description" content="Compress and resize JPG, PNG and WebP images online for free. Adjust quality and width, preview the result, and download — files never leave your device.">
+<!-- Pinterest Rich Pins read the Open Graph tags above. After claiming your site on Pinterest, add your verification tag here:
+<meta name="p:domain_verify" content="YOUR_PINTEREST_VERIFICATION_CODE"> -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Compressor & Resizer \u2013 Free, Private, In-Browser", "description": "Compress and resize JPG, PNG and WebP images online for free. Adjust quality and width, preview the result, and download \u2014 files never leave your device.", "url": "./image-compressor.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+<nav class="main" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="index.html#tools">All Tools</a>
+<a href="age-calculator.html">Age</a><a href="bmi-calculator.html">BMI</a>
+<a href="password-generator.html">Password</a><a href="qr-code-generator.html">QR Code</a>
+<a href="unit-converter.html">Units</a><a href="loan-emi-calculator.html">EMI</a>
+</nav></div></header>
+<section class="hero"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> › <a href="index.html#tools">Tools</a> › Image Compressor &amp; Resizer</div><h1>Image Compressor &amp; Resizer</h1><p>Shrink photo file sizes and resize dimensions right in your browser. Your images are never uploaded, so it is fast and completely private.</p></div></section>
+<main><div class="wrap">
+
+<section class="panel" aria-label="Image compressor and resizer">
+<div class="drop" id="drop">
+<p><b>Drag &amp; drop an image here</b>, or</p>
+<input type="file" id="file" accept="image/*" aria-label="Choose an image file">
+<p class="note">JPG, PNG, WebP, GIF or BMP. Your image is processed locally and never uploaded.</p>
+</div>
+<div class="form-grid" style="margin-top:18px">
+<div class="field"><label for="quality">Quality: <span id="qval">80</span>%</label>
+<input type="range" id="quality" min="10" max="100" value="80"><span class="hint">Lower quality = smaller file (JPG/WebP only).</span></div>
+<div class="field"><label for="maxw">Max width (px, 0 = original)</label>
+<input type="number" id="maxw" min="0" step="10" value="0"></div>
+<div class="field"><label for="format">Output format</label>
+<select id="format"><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option><option value="image/png">PNG</option></select></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+<section class="prose"><h2>About this tool</h2><p>Large photos slow down websites, bounce off email limits, and eat storage. Compressing them — re-encoding at a slightly lower quality and sensible dimensions — often cuts file size by 50–90% with no visible difference on screen.</p><p>Unlike most online compressors, this tool processes your image locally with the browser's canvas API. Nothing is uploaded to a server, there are no queues or watermarks, and you can convert between JPEG, WebP and PNG while you resize.</p>
+<h2>How to use it</h2><ol><li>Drag &amp; drop an image, or choose one from your device.</li><li>Adjust <b>quality</b> (80% is a good balance), an optional <b>max width</b>, and the output <b>format</b>.</li><li>Compare the before/after sizes and preview, then <b>download</b> the result.</li></ol>
+<h2>Frequently asked questions</h2><details><summary>Which format should I choose?</summary><p>JPEG suits photographs, WebP is usually 25–35% smaller than JPEG at the same quality and is supported by all modern browsers, and PNG is best for graphics with sharp edges or transparency (but ignores the quality setting).</p></details><details><summary>Will compression ruin my photo?</summary><p>At 75–85% quality the difference is essentially invisible on screen while the file shrinks a lot. Keep your original file as the master copy and use the compressed version for sharing or uploading.</p></details><details><summary>Are my images uploaded to a server?</summary><p>No. Compression happens entirely on your device using the canvas API, so private photos stay private — the tool even works offline once the page has loaded.</p></details></section>
+<div class="share" aria-label="Share this page"><span>Share:</span>
+<button type="button" data-share="pinterest">📌 Pinterest</button>
+<button type="button" data-share="facebook">Facebook</button>
+<button type="button" data-share="x">X</button>
+<button type="button" data-share="whatsapp">WhatsApp</button></div>
+<section class="related"><h2>You may also like</h2><div class="grid"><a class="card" href="loan-emi-calculator.html"><span class="cat">Finance</span><h3>Loan / EMI Calculator</h3><p>Estimate your monthly loan payment, total interest and total cost before you borrow.</p><span class="open">Open tool →</span></a>
+<a class="card" href="random-picker.html"><span class="cat">Generators</span><h3>Random Name &amp; Number Picker</h3><p>Pick a random winner from a list of names, or generate random numbers with a fun spin animation.</p><span class="open">Open tool →</span></a>
+<a class="card" href="age-calculator.html"><span class="cat">Calculators</span><h3>Age Calculator</h3><p>Find your exact age in years, months and days, plus a countdown to your next birthday.</p><span class="open">Open tool →</span></a></div></section>
+</div></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><h3>ToolNest</h3><p>Free, fast online tools that run entirely in your browser. No sign-up, and your data never leaves your device.</p></div>
+<div><h3>Popular tools</h3><ul><li><a href="age-calculator.html">Age Calculator</a></li>
+<li><a href="bmi-calculator.html">BMI Calculator</a></li>
+<li><a href="password-generator.html">Password Generator</a></li>
+<li><a href="word-counter.html">Word Counter</a></li>
+<li><a href="qr-code-generator.html">QR Code Generator</a></li></ul></div>
+<div><h3>More tools</h3><ul><li><a href="unit-converter.html">Unit Converter</a></li>
+<li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+<li><a href="image-compressor.html">Image Compressor &amp; Resizer</a></li>
+<li><a href="loan-emi-calculator.html">Loan / EMI Calculator</a></li>
+<li><a href="random-picker.html">Random Name &amp; Number Picker</a></li></ul></div>
+</div><div class="copyright">© <span id="year">2026</span> ToolNest. All tools are provided free for personal use. Results are estimates — always double-check important figures.</div>
+</div></footer>
+<script src="script.js"></script>
+<script>
+
+(function(){"use strict";
+var fileInput=document.getElementById("file"),drop=document.getElementById("drop"),res=document.getElementById("result");
+var img=new Image(),origFile=null,objectUrl=null,resultBlob=null,resultUrl=null;
+function kb(n){return n<1024?n+" B":(n/1024).toFixed(1)+" KB";}
+document.getElementById("quality").addEventListener("input",function(){
+  document.getElementById("qval").textContent=this.value;process();});
+["maxw","format"].forEach(function(id){document.getElementById(id).addEventListener("change",process);});
+function load(file){
+  if(!file||!/^image\//.test(file.type)){res.className="result show error";res.textContent="Please choose an image file.";return;}
+  origFile=file;
+  if(objectUrl)URL.revokeObjectURL(objectUrl);
+  objectUrl=URL.createObjectURL(file);
+  img.onload=process;img.src=objectUrl;
+}
+fileInput.addEventListener("change",function(){load(fileInput.files[0]);});
+["dragover","dragenter"].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add("over");});});
+["dragleave","drop"].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove("over");});});
+drop.addEventListener("drop",function(ev){load(ev.dataTransfer.files[0]);});
+function process(){
+  if(!origFile||!img.naturalWidth)return;
+  var maxw=+document.getElementById("maxw").value||0;
+  var scale=(maxw>0&&img.naturalWidth>maxw)?maxw/img.naturalWidth:1;
+  var w=Math.max(1,Math.round(img.naturalWidth*scale)),h=Math.max(1,Math.round(img.naturalHeight*scale));
+  var canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
+  var ctx=canvas.getContext("2d");
+  var format=document.getElementById("format").value;
+  if(format==="image/jpeg"){ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,h);}
+  ctx.drawImage(img,0,0,w,h);
+  var q=+document.getElementById("quality").value/100;
+  canvas.toBlob(function(blob){
+    if(!blob){res.className="result show error";res.textContent="Your browser could not encode that format — try JPEG or PNG.";return;}
+    resultBlob=blob;
+    if(resultUrl)URL.revokeObjectURL(resultUrl);
+    resultUrl=URL.createObjectURL(blob);
+    var saved=origFile.size?Math.round((1-blob.size/origFile.size)*100):0;
+    var ext=format.split("/")[1].replace("jpeg","jpg");
+    res.className="result show";
+    res.innerHTML='<div class="stats">'
+      +'<div class="stat"><b>'+kb(origFile.size)+'</b><span>original · '+img.naturalWidth+'×'+img.naturalHeight+'</span></div>'
+      +'<div class="stat"><b>'+kb(blob.size)+'</b><span>compressed · '+w+'×'+h+'</span></div>'
+      +'<div class="stat"><b>'+(saved>=0?saved+"% smaller":Math.abs(saved)+"% larger")+'</b><span>size change</span></div></div>'
+      +'<p style="text-align:center;margin-top:16px"><img class="preview" alt="Compressed image preview" src="'+resultUrl+'"></p>'
+      +'<div class="actions" style="justify-content:center"><a class="btn" id="dl" download="compressed.'+ext+'" href="'+resultUrl+'">Download compressed image</a></div>'
+      +(saved<0?'<p class="note">The result is larger than the original — try a lower quality, a smaller width, or WebP format.</p>':"");
+  },format,q);
+}
+})();
+
+</script>
+</body>
+</html>

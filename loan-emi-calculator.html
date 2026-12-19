@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan / EMI Calculator – Monthly Payment &amp; Total Interest | ToolNest</title>
+<meta name="description" content="Calculate your monthly loan payment (EMI), total interest and total payable, with a year-by-year breakdown. Free EMI calculator for home, car and personal loans.">
+<meta name="robots" content="index, follow">
+<!-- Canonical is a relative placeholder: replace with your absolute domain URL when you publish (see README.md). -->
+<link rel="canonical" href="./loan-emi-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolNest">
+<meta property="og:title" content="Loan / EMI Calculator – Monthly Payment &amp; Total Interest | ToolNest">
+<meta property="og:description" content="Calculate your monthly loan payment (EMI), total interest and total payable, with a year-by-year breakdown. Free EMI calculator for home, car and personal loans.">
+<meta property="og:url" content="./loan-emi-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Loan / EMI Calculator – Monthly Payment &amp; Total Interest | ToolNest">
+<meta name="twitter:description" content="Calculate your monthly loan payment (EMI), total interest and total payable, with a year-by-year breakdown. Free EMI calculator for home, car and personal loans.">
+<!-- Pinterest Rich Pins read the Open Graph tags above. After claiming your site on Pinterest, add your verification tag here:
+<meta name="p:domain_verify" content="YOUR_PINTEREST_VERIFICATION_CODE"> -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Loan / EMI Calculator \u2013 Monthly Payment & Total Interest", "description": "Calculate your monthly loan payment (EMI), total interest and total payable, with a year-by-year breakdown. Free EMI calculator for home, car and personal loans.", "url": "./loan-emi-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html">Tool<span>Nest</span></a>
+<button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+<nav class="main" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="index.html#tools">All Tools</a>
+<a href="age-calculator.html">Age</a><a href="bmi-calculator.html">BMI</a>
+<a href="password-generator.html">Password</a><a href="qr-code-generator.html">QR Code</a>
+<a href="unit-converter.html">Units</a><a href="loan-emi-calculator.html">EMI</a>
+</nav></div></header>
+<section class="hero"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> › <a href="index.html#tools">Tools</a> › Loan / EMI Calculator</div><h1>Loan / EMI Calculator</h1><p>See your monthly payment, total interest and a year-by-year breakdown before you sign — for home, car or personal loans.</p></div></section>
+<main><div class="wrap">
+
+<section class="panel" aria-label="Loan EMI calculator">
+<div class="form-grid">
+<div class="field"><label for="amount">Loan amount</label><input type="number" id="amount" min="0" step="any" value="100000"></div>
+<div class="field"><label for="rate">Annual interest rate (%)</label><input type="number" id="rate" min="0" step="any" value="8.5"></div>
+<div class="field"><label for="years">Tenure (years)</label><input type="number" id="years" min="0" step="any" value="5"></div>
+<div class="field"><label for="months">Extra months</label><input type="number" id="months" min="0" max="11" step="1" value="0"></div>
+<div class="field"><label for="currency">Currency symbol</label>
+<select id="currency"><option>$</option><option>€</option><option>£</option><option>₹</option><option>Rs </option></select></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+<div id="schedule"></div>
+<p class="note">Estimate only: actual payments depend on your lender's fees, compounding method and any prepayments. This is not financial advice.</p>
+</section>
+<section class="prose"><h2>About this tool</h2><p>An EMI (Equated Monthly Instalment) spreads a loan into equal monthly payments covering both principal and interest. Early payments are mostly interest; later ones are mostly principal — which is why the total interest on a long tenure can rival the amount borrowed.</p><p>Enter the amount, annual interest rate and tenure to see the monthly payment, how much interest you will pay in total, and a year-by-year table of principal, interest and remaining balance. Try shortening the tenure or raising the payment to see how much interest you save.</p>
+<h2>How to use it</h2><ol><li>Enter the <b>loan amount</b> and <b>annual interest rate</b>.</li><li>Set the <b>tenure</b> in years (plus any extra months) and pick a currency.</li><li>Read your EMI, total interest, and the year-by-year breakdown below.</li></ol>
+<h2>Frequently asked questions</h2><details><summary>How is EMI calculated?</summary><p>EMI = P × r × (1+r)ⁿ ÷ ((1+r)ⁿ − 1), where P is the principal, r the monthly interest rate (annual rate ÷ 12), and n the number of monthly payments. This calculator applies that formula instantly.</p></details><details><summary>How can I reduce total interest?</summary><p>Shorten the tenure, make part-prepayments when possible (they cut the principal that interest is charged on), or refinance to a lower rate. Even one extra EMI per year can save a surprising amount.</p></details><details><summary>Does the EMI include fees and insurance?</summary><p>No — it covers principal and interest only. Processing fees, insurance and taxes are extra, so always compare the lender's APR or total cost, not just the EMI.</p></details></section>
+<div class="share" aria-label="Share this page"><span>Share:</span>
+<button type="button" data-share="pinterest">📌 Pinterest</button>
+<button type="button" data-share="facebook">Facebook</button>
+<button type="button" data-share="x">X</button>
+<button type="button" data-share="whatsapp">WhatsApp</button></div>
+<section class="related"><h2>You may also like</h2><div class="grid"><a class="card" href="random-picker.html"><span class="cat">Generators</span><h3>Random Name &amp; Number Picker</h3><p>Pick a random winner from a list of names, or generate random numbers with a fun spin animation.</p><span class="open">Open tool →</span></a>
+<a class="card" href="age-calculator.html"><span class="cat">Calculators</span><h3>Age Calculator</h3><p>Find your exact age in years, months and days, plus a countdown to your next birthday.</p><span class="open">Open tool →</span></a>
+<a class="card" href="bmi-calculator.html"><span class="cat">Health</span><h3>BMI Calculator</h3><p>Calculate your Body Mass Index in metric or imperial units and see where you fall on the scale.</p><span class="open">Open tool →</span></a></div></section>
+</div></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><h3>ToolNest</h3><p>Free, fast online tools that run entirely in your browser. No sign-up, and your data never leaves your device.</p></div>
+<div><h3>Popular tools</h3><ul><li><a href="age-calculator.html">Age Calculator</a></li>
+<li><a href="bmi-calculator.html">BMI Calculator</a></li>
+<li><a href="password-generator.html">Password Generator</a></li>
+<li><a href="word-counter.html">Word Counter</a></li>
+<li><a href="qr-code-generator.html">QR Code Generator</a></li></ul></div>
+<div><h3>More tools</h3><ul><li><a href="unit-converter.html">Unit Converter</a></li>
+<li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+<li><a href="image-compressor.html">Image Compressor &amp; Resizer</a></li>
+<li><a href="loan-emi-calculator.html">Loan / EMI Calculator</a></li>
+<li><a href="random-picker.html">Random Name &amp; Number Picker</a></li></ul></div>
+</div><div class="copyright">© <span id="year">2026</span> ToolNest. All tools are provided free for personal use. Results are estimates — always double-check important figures.</div>
+</div></footer>
+<script src="script.js"></script>
+<script>
+
+(function(){"use strict";
+var res=document.getElementById("result"),sched=document.getElementById("schedule");
+function money(n,sym){return sym+Math.round(n).toLocaleString();}
+function calc(){
+  var P=parseFloat(document.getElementById("amount").value),
+      annual=parseFloat(document.getElementById("rate").value),
+      n=Math.round((parseFloat(document.getElementById("years").value)||0)*12+(parseFloat(document.getElementById("months").value)||0)),
+      sym=document.getElementById("currency").value;
+  res.className="result show";
+  if(!(P>0)||!(annual>=0)||!(n>0)){res.classList.add("error");res.innerHTML="Enter a loan amount, interest rate and tenure.";sched.innerHTML="";return;}
+  var r=annual/1200;
+  var emi=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+  var total=emi*n,interest=total-P;
+  var pPct=P/total*100;
+  res.innerHTML='<div class="big">Monthly payment (EMI): '+money(emi,sym)+'</div>'
+   +'<div class="bar"><div class="p" style="width:'+pPct+'%"></div><div class="i" style="width:'+(100-pPct)+'%"></div></div>'
+   +'<p class="note"><span style="color:#4f46e5">■</span> Principal '+pPct.toFixed(1)+'% &nbsp; <span style="color:#f59e0b">■</span> Interest '+(100-pPct).toFixed(1)+'%</p>'
+   +'<div class="stats">'
+   +'<div class="stat"><b>'+money(P,sym)+'</b><span>principal</span></div>'
+   +'<div class="stat"><b>'+money(interest,sym)+'</b><span>total interest</span></div>'
+   +'<div class="stat"><b>'+money(total,sym)+'</b><span>total payable</span></div>'
+   +'<div class="stat"><b>'+n+'</b><span>monthly payments</span></div></div>';
+  // Year-by-year amortisation summary
+  var bal=P,rows="",yearInt=0,yearPrin=0;
+  for(var m=1;m<=n;m++){
+    var intPart=bal*r,prinPart=emi-intPart;bal-=prinPart;
+    yearInt+=intPart;yearPrin+=prinPart;
+    if(m%12===0||m===n){
+      rows+="<tr><td>Year "+Math.ceil(m/12)+"</td><td>"+money(yearPrin,sym)+"</td><td>"+money(yearInt,sym)+"</td><td>"+money(Math.max(0,bal),sym)+"</td></tr>";
+      yearInt=0;yearPrin=0;
+    }
+  }
+  sched.innerHTML='<h3>Year-by-year breakdown</h3><div style="overflow-x:auto"><table><thead><tr><th>Period</th><th>Principal paid</th><th>Interest paid</th><th>Balance left</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+["amount","rate","years","months","currency"].forEach(function(id){
+  document.getElementById(id).addEventListener("input",calc);});
+calc();
+})();
+
+</script>
+</body>
+</html>
